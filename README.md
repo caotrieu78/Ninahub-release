@@ -6,10 +6,18 @@
 |---|---|
 | Mac chip Apple (M1 trở lên) | `NinaHub-...-AppleSilicon.dmg` |
 | Mac chip Intel | `NinaHub-...-Intel.dmg` |
+| Windows 10, 11 | `NinaHub-...-Windows.exe` |
 
-Xem loại chip: bấm biểu tượng quả táo ở góc trái màn hình → **Giới thiệu về máy Mac này**.
+Xem loại chip Mac: bấm biểu tượng quả táo ở góc trái màn hình → **Giới thiệu về máy Mac này**.
 
-## Cài đặt
+## Cài trên Windows
+
+1. Mở file `.exe` vừa tải.
+2. Nếu Windows hiện bảng xanh “Windows protected your PC”: bấm **More info** (Thông tin thêm) → **Run anyway** (Vẫn chạy). Chỉ phải làm một lần.
+3. Bấm **Cài đặt**, xong thì mở **NinaHub** từ biểu tượng ngoài màn hình.
+4. Giữ kết nối mạng, lần đầu NinaHub tải thêm trình duyệt dùng để đăng bài.
+
+## Cài trên Mac
 
 1. Mở file `.dmg`, kéo **NinaHub** vào **Applications**.
 2. Mở NinaHub trong Applications. Lần đầu Mac có thể chặn.
